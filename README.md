@@ -11,10 +11,11 @@ Progress screenshot:
 
 ## What I've done so far
 - Modeled the base structure of the hut
-
+- set up the lightning
+- customized the textures
 ## Tools
 Blender, Cycles
 
 ## Credits
 - Model: made by me
-- Textures: add your sources here (e.g. Poly Haven, ambientCG)
+- Textures: Poly Haven
